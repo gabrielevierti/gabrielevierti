@@ -8,7 +8,7 @@
 
 I build **Molten Engine**, a game engine for Apple silicon, software for **Even Realities smart glasses**, native apps for **iPhone, iPad and Apple Watch**, and free courses and tools that run in the browser. Almost everything is open source and works without accounts, ads or paid backends.
 
-Lately I have been working on [Scia](https://github.com/gabrielevierti/scia), [EAEngineSim](https://github.com/gabrielevierti/eaenginesim) and [Minicompo](https://github.com/gabrielevierti/minicompo).
+Lately I have been working on [Sector Four](https://github.com/gabrielevierti/sector4), [EAEngineSim](https://github.com/gabrielevierti/eaenginesim) and [Minicompo](https://github.com/gabrielevierti/minicompo).
 
 ## Graphics and games
 
@@ -18,10 +18,10 @@ Lately I have been working on [Scia](https://github.com/gabrielevierti/scia), [E
 
 <p>
   <a href="https://gabrielevierti.github.io/eaenginesim/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/eaenginesim-dark.svg"><img src="assets/eaenginesim-light.svg" width="49%" alt="EAEngineSim: Build a combustion engine and hear it: the sound is simulated, not recorded. 264 real cars."></picture></a>
-  <a href="https://gabrielevierti.github.io/scia/site/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/scia-dark.svg"><img src="assets/scia-light.svg" width="49%" alt="Scia: Formula 1 races since 2018, replayed in 3D from real data, with telemetry and team radio."></picture></a>
+  <a href="https://github.com/gabrielevierti/sector4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sector4-dark.svg"><img src="assets/sector4-light.svg" width="49%" alt="Sector Four: Formula 1 races since 2018, replayed in 3D from real data, with telemetry and team radio."></picture></a>
 </p>
 
-<sub>Code: [eaenginesim](https://github.com/gabrielevierti/eaenginesim) · [scia](https://github.com/gabrielevierti/scia)</sub>
+<sub>Code: [eaenginesim](https://github.com/gabrielevierti/eaenginesim)</sub>
 
 - **[LearnMetal Engine](https://github.com/gabrielevierti/learnmetal-engine)**: a small game engine on Metal, written twice, in Swift and in C++, with two complete games and an editor
 

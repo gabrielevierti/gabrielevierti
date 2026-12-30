@@ -3,6 +3,7 @@
 #
 # Renaming a repository needs no change here. `repo` is only the name the project had
 # when it was added: from then on it is followed by GitHub's internal id.
+# A repository deleted and created again under another name is a new one: change `repo`.
 #
 # Each project has either
 #   repo = "name"        a repository. Its title comes from the first heading of its README
@@ -12,7 +13,7 @@
 #   card   true for a card, "wide" for a full-width one. Without it, it is a line of text
 #   label  the small line at the top of the card
 #   art    the drawing on the card, from generator/art. If missing, `repo` is used
-#   site   the project opens its GitHub Pages site: "" for the root, or a folder like "site/"
+#   site   the project opens its GitHub Pages site: "" for the root, or a folder like "docs/"
 #   link   any other address to open
 #   title  a title of your choice, used until the repository is renamed
 #
@@ -60,11 +61,11 @@ text = "Build a combustion engine and hear it: the sound is simulated, not recor
 site = ""
 
 [[section.project]]
-repo = "scia"
+repo = "sector4"
 card = true
-label = "Race analysis · Browser"
+label = "F1 race analyzer · Browser"
 text = "Formula 1 races since 2018, replayed in 3D from real data, with telemetry and team radio."
-site = "site/"
+site = ""
 
 [[section.project]]
 repo = "learnmetal-engine"
