@@ -1,0 +1,265 @@
+# What appears on the profile. README.md and assets/ are generated from this file:
+# change things here, never there.
+#
+# Renaming a repository needs no change here. `repo` is only the name the project had
+# when it was added: from then on it is followed by GitHub's internal id.
+#
+# Each project has either
+#   repo = "name"        a repository. Its title comes from the first heading of its README
+#   app  = 1234567890    an app on the App Store (id, or bundle id). Its title comes from the Store
+# and then
+#   text   one or two lines on what it is. Leave the project's name out of it
+#   card   true for a card, "wide" for a full-width one. Without it, it is a line of text
+#   label  the small line at the top of the card
+#   art    the drawing on the card, from generator/art. If missing, `repo` is used
+#   site   the project opens its GitHub Pages site: "" for the root, or a folder like "site/"
+#   link   any other address to open
+#   title  a title of your choice, used until the repository is renamed
+#
+# New public repositories and new apps show up on their own. To keep one out, see `hide`.
+
+owner = "gabrielevierti"
+app_store_developer = 6832491265
+app_store_country = "it"
+
+# Never shown. Forks and archived repositories are left out already.
+hide = ["gabrielevierti", "*-support"]
+
+intro = """
+I build **Molten Engine**, a game engine for Apple silicon, software for **Even Realities smart glasses**, \
+native apps for **iPhone, iPad and Apple Watch**, and free courses and tools that run in the browser. \
+Almost everything is open source and works without accounts, ads or paid backends.
+"""
+
+[header]
+name = "Gabriele Vierti"
+role = "Independent developer · Milan, Italy"
+lines = [
+  "A game engine for Apple silicon, built on Metal",
+  "Software for Even Realities smart glasses",
+  "Native apps for iPhone, iPad and Apple Watch",
+  "Free courses and tools that run in the browser",
+]
+
+
+[[section]]
+title = "Graphics and games"
+
+[[section.project]]
+repo = "moltenengine"
+card = "wide"
+label = "Game engine for Apple silicon"
+text = "A native game engine for Apple silicon, built on Metal. Games in C++ or visual scripts, made in a full editor."
+tags = ["GPL-3.0", "C++", "Metal", "macOS · iOS · iPadOS", "Early development"]
+
+[[section.project]]
+repo = "eaenginesim"
+card = true
+label = "Engine simulator · Browser, C++, Unity"
+text = "Build a combustion engine and hear it: the sound is simulated, not recorded. 264 real cars."
+site = ""
+
+[[section.project]]
+repo = "scia"
+card = true
+label = "Race analysis · Browser"
+text = "Formula 1 races since 2018, replayed in 3D from real data, with telemetry and team radio."
+site = "site/"
+
+[[section.project]]
+repo = "learnmetal-engine"
+text = "a small game engine on Metal, written twice, in Swift and in C++, with two complete games and an editor"
+
+
+[[section]]
+title = "Smart glasses"
+
+[[section.project]]
+repo = "glyphOS"
+card = true
+label = "Even Realities G1 · Firmware"
+text = "An open operating system for the G1: its own firmware, apps and assistant. Nothing in the cloud."
+
+[[section.project]]
+repo = "glyph"
+card = true
+label = "Even Realities G2 · TypeScript"
+text = "UI framework for the G2 display: 136 components, charts and 279 icons."
+
+[[section.project]]
+repo = "openg1-sdk"
+text = "open SDK and simulator for the G1, with one API on a computer, Android and iPhone"
+
+[[section.project]]
+repo = "er-studio"
+text = "VS Code extension for building G2 apps, with the simulator beside the code"
+
+[[section.project]]
+repo = "tideview"
+text = "speed, course, wind and sea state on the G2, from the phone's GPS and a public forecast"
+
+[[section.project]]
+repo = "g2modelviewer"
+text = "a software 3D renderer that shows OBJ and GLB models on the G2"
+
+
+[[section]]
+title = "On the App Store"
+apps = true   # new apps are added to this section
+
+[[section.project]]
+app = 6832491263
+card = true
+art = "quota"
+label = "iPhone · iPad · Mac · Watch"
+text = "Flight radar with live air traffic, weather and airports. Free, no ads, no account."
+
+[[section.project]]
+app = 6835143643
+card = true
+art = "lineami"
+label = "iPhone · Apple Watch"
+text = "Metro, tram, bus and trains in Milan, with step-by-step guidance. Works offline."
+
+[[section.project]]
+app = 6843093225
+card = true
+art = "ghisa"
+label = "iPhone · Apple Watch"
+text = "Workouts and meals planned around your work shifts. Free, no ads, no account."
+
+[[section.project]]
+app = 6842953503
+card = true
+art = "bolina"
+label = "iPhone · iPad"
+text = "The Italian boating licence: 61 lessons, 663 quizzes and chart work. Works offline."
+
+[[section.project]]
+app = "it.gabrielevierti.scontrino"
+title = "Scontrino"
+link = "https://gabrielevierti.github.io/scontrino-support/"
+text = "how much you can spend today, worked out like a receipt"
+
+
+[[section]]
+title = "Free courses"
+
+[[section.project]]
+repo = "learnmetal"
+card = true
+label = "Course · English and Italian"
+text = "3D graphics with Apple's Metal, from the first triangle to PBR, in Swift and C++."
+site = ""
+
+[[section.project]]
+repo = "learncplusplus"
+card = true
+label = "Course · English and Italian"
+text = "103 lessons, memory and algorithm visualizations, and a playground."
+site = ""
+
+[[section.project]]
+repo = "learnelectronics"
+card = true
+label = "Course · English and Italian"
+text = "From Ohm's law to robots: 75 chapters and an Arduino simulator in the browser."
+site = ""
+
+[[section.project]]
+repo = "arabodazero"
+card = true
+label = "Course · Italian"
+text = "Free, open Arabic course for Italian speakers, from the alphabet to level C1."
+link = "https://www.arabodazero.it"
+
+[[section.project]]
+repo = "cinesedazero"
+text = "Mandarin for Italian speakers, up to HSK 1, on a map drawn like a metro line"
+site = ""
+
+[[section.project]]
+repo = "patente-nautica"
+text = "the Italian boating licence course, with simulations and timed mock exams"
+site = ""
+
+[[section.project]]
+repo = "doppiando"
+text = "a dubbing studio in the browser: listen, record over the scene, compare, export"
+site = ""
+
+[[section.project]]
+repo = "vhash"
+text = "MD5, SHA-1 and SHA-256 written from scratch in Python, with a step-by-step tutorial"
+
+
+[[section]]
+title = "Tools"
+
+[[section.project]]
+repo = "metrica"
+card = true
+label = "Video to 3D · Browser"
+text = "Drop in a video, get the place back: a 3D scene to walk through and measure."
+site = ""
+
+[[section.project]]
+repo = "plastico"
+card = true
+label = "Maps to 3D prints · Browser"
+text = "Pick a place on the map and get a multicolour relief model, ready to print."
+site = ""
+
+[[section.project]]
+repo = "setaccio"
+text = "one search box for 13 OSINT sites: domains, companies, photos and places"
+site = ""
+
+[[section.project]]
+repo = "webos-launcher"
+text = "an ad-free home screen for rooted LG TVs, lettered like a departures board"
+
+[[section.project]]
+repo = "Personal-Financial-Intelligence"
+text = "personal finance that stays in your browser, with bank sync and a local AI assistant"
+
+[[section.project]]
+repo = "templogin"
+text = "temporary sign-in for shared TVs: scan a QR code, choose for how long"
+
+[[section.project]]
+repo = "baked-mind"
+title = "BakedMind"
+text = "an experiment: answers from reviewed facts, with sources and no neural model"
+
+[[section.project]]
+repo = "umai"
+text = "a recipe writer that runs on a local model, with pantry, shopping list and cook mode"
+
+[[section.project]]
+repo = "tratta"
+text = "a trip planner with a timeline, a live map and an itemised budget, usable offline"
+
+[[section.project]]
+repo = "nup-extractor"
+text = "command-line extractor for NUP containers, in one Python file"
+
+
+[[section]]
+title = "Hardware and 3D printing"
+
+[[section.project]]
+repo = "nodo"
+text = "an iPad dashboard for DIY electronics, over Bluetooth or a local hub (prototype)"
+
+[[section.project]]
+repo = "minicompo"
+text = "a folding electric scooter that closes into a suitcase, with 3D-printed shells (design stage)"
+
+[[section.project]]
+repo = "cetus-x-orb"
+text = "a printed ball cage for the BetaFPV Cetus X, made to fly into walls (not flown yet)"
+
+[[section.project]]
+repo = "cetus-x-dart"
+text = "a printed kit that turns the Cetus X into a slim, arrow-shaped drone"
